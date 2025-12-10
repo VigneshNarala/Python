@@ -28,7 +28,7 @@ for i in range(n):
     leng.append(random.choice(names))
 print(leng)
 ages = [3,39,74,79,59,19,28,21,98,60,61,56,74,16,61,13,81,17,8,9,82,43]
-bhAAi_fans = []
+bhAAi_fans = [harsha]
 teen = []
 middle_age = []
 old = []

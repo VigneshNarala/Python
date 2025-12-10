@@ -1,0 +1,28 @@
+The Maze Solver Challenge at TechnoXian requires participants to build an autonomous robot capable of 
+navigating a maze and reaching the finish tile in the shortest time. 
+The official rulebook for the 2024 competition outlines specific guidelines for the robot's design 
+and functionality. Key requirements include:
+
+- **Autonomy**: The robot must operate without any external control, relying solely on its onboard systems 
+to navigate the maze.
+
+- **Dimensions**: The robot must fit within a box measuring 30 cm in length, 30 cm in width, and 40 cm in 
+height at any point during the competition.
+
+- **Weight**: The maximum allowable weight for the robot is 5 kg, including the battery, with a tolerance 
+of 5%.
+
+- **Power Supply**: Batteries must be sealed, immobilized electrolyte types (such as gel cell, lithium, 
+NiCad, or dry cells). The electric voltage anywhere in the machine should not exceed 12V DC at any time.
+
+- **Infrared Emission**: The robot must not emit infrared light that could interfere with other robots. 
+However, optical sensors (e.g., infrared-distance sensors) may be used if they do not affect other robots.
+
+- **Construction**: Ready-made robots are not permitted. Participants must construct their own robots,
+ although TechnoXian-listed DIY kits are allowed.
+
+For detailed information and additional rules, you can refer to the official rulebook: .
+
+For a visual overview of the competition, you might find this video helpful:
+
+ 
